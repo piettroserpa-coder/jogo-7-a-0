@@ -1,0 +1,142 @@
+{
+    "players": {
+        "santos": {
+            "pelé": {
+                "id": "pele",
+                "name": "Pelé",
+                "position": "FW",
+                "team": "Santos",
+                "era": "60s",
+                "attributes": {
+                    "finishing": 99,
+                    "passing": 92,
+                    "defense": 45,
+                    "physical": 88,
+                    "heading": 85,
+                    "speed": 94
+                },
+                "icon": "👑",
+                "rating": 99,
+                "titles": 3
+            },
+            "neymar": {
+                "id": "neymar",
+                "name": "Neymar Jr",
+                "position": "LW",
+                "team": "Santos",
+                "era": "10s",
+                "attributes": {
+                    "finishing": 93,
+                    "passing": 91,
+                    "defense": 30,
+                    "physical": 72,
+                    "heading": 62,
+                    "speed": 95
+                },
+                "icon": "✨",
+                "rating": 94,
+                "titles": 1
+            }
+        },
+        "flamengo": {
+            "zico": {
+                "id": "zico_fla",
+                "name": "Zico",
+                "position": "AM",
+                "team": "Flamengo",
+                "era": "80s",
+                "attributes": {
+                    "finishing": 96,
+                    "passing": 98,
+                    "defense": 40,
+                    "physical": 76,
+                    "heading": 72,
+                    "speed": 86
+                },
+                "icon": "⚡",
+                "rating": 97,
+                "titles": 1
+            }
+        },
+        "corinthians": {
+            "socrates": {
+                "id": "socrates_cor",
+                "name": "Sócrates",
+                "position": "AM",
+                "team": "Corinthians",
+                "era": "80s",
+                "attributes": {
+                    "finishing": 86,
+                    "passing": 95,
+                    "defense": 56,
+                    "physical": 83,
+                    "heading": 73,
+                    "speed": 79
+                },
+                "icon": "🧠",
+                "rating": 92,
+                "titles": 0
+            }
+        },
+        "botafogo": {
+            "garrincha": {
+                "id": "garrincha_bot",
+                "name": "Garrincha",
+                "position": "RW",
+                "team": "Botafogo",
+                "era": "60s",
+                "attributes": {
+                    "finishing": 88,
+                    "passing": 93,
+                    "defense": 30,
+                    "physical": 70,
+                    "heading": 65,
+                    "speed": 97
+                },
+                "icon": "🦅",
+                "rating": 96,
+                "titles": 2
+            }
+        },
+        "vasco": {
+            "romario": {
+                "id": "romario_vas",
+                "name": "Romário",
+                "position": "FW",
+                "team": "Vasco",
+                "era": "90s",
+                "attributes": {
+                    "finishing": 97,
+                    "passing": 80,
+                    "defense": 25,
+                    "physical": 72,
+                    "heading": 68,
+                    "speed": 89
+                },
+                "icon": "🐆",
+                "rating": 95,
+                "titles": 1
+            }
+        },
+        "cruzeiro": {
+            "ronaldo": {
+                "id": "ronaldo_cru",
+                "name": "Ronaldo Fenômeno",
+                "position": "FW",
+                "team": "Cruzeiro",
+                "era": "90s",
+                "attributes": {
+                    "finishing": 98,
+                    "passing": 83,
+                    "defense": 30,
+                    "physical": 89,
+                    "heading": 76,
+                    "speed": 96
+                },
+                "icon": "🔥",
+                "rating": 97,
+                "titles": 2
+            }
+        }
+    }
+}
